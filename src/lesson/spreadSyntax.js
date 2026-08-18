@@ -1,11 +1,22 @@
 // ここにコードを書きながら確認しましょう！
+const numbers = [1, 2, 3, 4, 5];
+
+console.log(numbers); // [1, 2, 3, 4, 5]
+console.log(...numbers); // 1 2 3 4 5
+
+
+const copyNumbers = [...numbers];
+
+console.log(copyNumbers); // [1, 2, 3, 4, 5]
 
 
 
+const animal = ['cat', 'dog'];
+const fruit = ['apple', 'orange'];
 
+const mergeArray = [...animal, ...fruit];
 
-
-
+console.log(mergeArray);
 
 
 
@@ -17,6 +28,8 @@ const packageManager = ['npm', 'yarn', 'pnpm'];
 
 function arrayFn(array) {
   const framework = ['Vue', 'React', 'Svelte'];
+
+  return  [...array, ...framework];
 }
 
 console.log(arrayFn(packageManager));
@@ -32,4 +45,5 @@ const objectB = {
   version: 3,
 };
 
-console.log();
+const objectC = {...objectA, ...objectB, routingLibrary: 'Vue Router'};
+console.log(objectC);
